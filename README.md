@@ -2,7 +2,7 @@
 A premium digital services showcase card built with HTML and CSS.
 
 ## Live Demo
-[View Services Card](https://lexogamer786-cyber.github.io/digital-services-card/)
+[View Services Card](https://services-card783.netlify.app/)
 
 ## About This Project
 A professional services presentation card designed for digital freelancing.
